@@ -85,6 +85,7 @@
 							] ++ lib.optionals (profile == "gaming") [
 								"applications:discord.desktop"
 								"applications:steam.desktop"
+								"applications:heroic.desktop"
 							];
 							appearance.showTooltips = true;
 						};

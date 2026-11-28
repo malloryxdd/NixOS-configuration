@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, lib, profile, ... }:
 {
 	home.packages = with pkgs; [
 		nerd-fonts.iosevka
@@ -17,5 +17,12 @@
 		winetricks
 		gimp
 		virt-manager
+		yazi
+	]++ lib.optionals (profile == "gaming")[
+		steam
+		heroic
+		protonplus
+		retroarch
+		discord
 	];
 }
