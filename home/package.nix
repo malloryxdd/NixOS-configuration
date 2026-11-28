@@ -14,9 +14,8 @@
 		qbittorrent
 		google-chrome
 		kdePackages.kdeconnect-kde
-		telegram-desktop
-		zapzap
 		winetricks
 		gimp
+		virt-manager
 	];
 }

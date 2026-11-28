@@ -5,7 +5,7 @@
 		enable = true;
 		workspace = {
 			clickItemTo = "select";
-			widgetStyle = "MS Windows 9x";
+			widgetStyle = "Windows";
 			colorScheme = "nordicbluish";
 			cursor.theme = "Nordic-cursors";
 			iconTheme = "Nordic-bluish";
@@ -21,6 +21,54 @@
 		};
 		panels = [
 			{
+				location = "top";
+				height = 25;
+				floating = false;
+				hiding = "none";
+				lengthMode = "fill";
+				screen = "all";
+				widgets = [
+					{
+						kickoff = {
+							icon = "nix-snowflake-white";
+							sortAlphabetically = true;
+						};
+					} 
+					"org.kde.milou"
+					"org.kde.plasma.timer"
+					"org.kde.plasma.weather"
+					"org.kde.plasma.panelspacer"
+					{
+						name = "plasmusic-toolbar";
+						config.General = {
+							preferredSource = "spotify";
+						};
+					}
+					"org.kde.plasma.systemtray"
+					{
+						systemMonitor = {
+							title = "CPU";
+							displayStyle = "org.kde.ksysguard.piechart";
+							sensors = [{ name = "cpu/all/usage"; color = "180,190,254"; label = "CPU"; }];
+						};
+					}
+					{
+						systemMonitor = {
+							title = "RAM";
+							displayStyle = "org.kde.ksysguard.piechart";
+							sensors = [{ name = "memory/physical/usedPercent"; color = "180,190,254"; label = "RAM"; }];
+						};
+					}
+					{
+						digitalClock = {
+							date.enable = false;
+							time.format = "24h";
+							calendar.firstDayOfWeek = "monday";
+						};
+					}
+				];
+			}
+			{
 				location = "bottom";
 				height = 45;
 				floating = false;
@@ -28,12 +76,6 @@
 				screen = "all";
 				lengthMode = "fit";
 				widgets = [
-					{
-						kickoff = {
-							icon = "nix-snowflake-white";
-							sortAlphabetically = true;
-						};
-					}
 					{
 						iconTasks = {
 							launchers = [
@@ -45,20 +87,6 @@
 								"applications:steam.desktop"
 							];
 							appearance.showTooltips = true;
-						};
-					}
-					{
-						name = "plasmusic-toolbar";
-						config.General = {
-							preferredSource = "spotify";
-						};
-					}
-					"org.kde.plasma.systemtray"
-					{
-						digitalClock = {
-							date.enable = false;
-							time.format = "24h";
-							calendar.firstDayOfWeek = "monday";
 						};
 					}
 				];

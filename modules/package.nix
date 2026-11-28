@@ -18,5 +18,7 @@
 		kdePackages.kimageformats
 		kdePackages.qtimageformats
 		kdePackages.taglib
+		qemu
+		libvirt
 	];
 }
